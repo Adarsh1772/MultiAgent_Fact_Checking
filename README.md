@@ -1,7 +1,7 @@
 # MultiAgent_Fact_Checking
 Multi-Agent Fact Checking System
 
-Overview
+## Overview
 
 The Multi-Agent Fact Checking System is a machine learning-based project designed to classify textual claims into three categories: SUPPORTS, REFUTES, and NOT ENOUGH INFO.
 
@@ -9,7 +9,7 @@ The project implements and compares two machine learning algorithms, Multinomial
 
 It uses the FEVER (Fact Extraction and VERification) dataset and TF-IDF vectorization to convert textual claims into numerical features before classification.
 
-Objectives
+## Objectives
 
 - Develop a machine learning-based fact-checking baseline.
 - Classify claims into three verification categories.
